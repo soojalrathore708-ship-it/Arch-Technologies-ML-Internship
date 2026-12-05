@@ -12,7 +12,4 @@
 ## Tools
 Python, Google Colab, pandas, scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
-## How to run
-1. Open a notebook in Google Colab.
-2. Download the dataset from Kaggle and place it in the Google Drive path set in the notebook.
-3. Select Runtime > Run all.
+
